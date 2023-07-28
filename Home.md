@@ -5,4 +5,4 @@
 |---|---|
 main | "tuotantokoodi" (testattu/julkaistu)
 development | uusi versio/päivitetään
-teaser | developmentin alle ominaisuus
+teaser | developmentin alle ominaisuus, jotta ei tee 2 ihmistä samaa
