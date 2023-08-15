@@ -4,7 +4,7 @@
 |Haaran nimi | Selitys |
 |---|---|
 main | "tuotantokoodi" (testattu/julkaistu)
-dev/development | uusi versio/päivitetään
+dev/development | uusi versio/päivitetään/tekeillä
 teaser | developmentin alle ominaisuus, jotta ei tee 2 ihmistä samaa
 
 
